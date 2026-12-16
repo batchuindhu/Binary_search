@@ -1,4 +1,5 @@
 find the greatest character that is lessthan the target character in the array
+ord: ord is used for findong the ASCII value of each character
 arr=['c','e','k','y']
 target='d'
 def fun(arr,target):
