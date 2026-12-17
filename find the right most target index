@@ -12,6 +12,8 @@ def fun(arr,target):
             right=mid-1
         else:
             left=mid+1 
+    if arr[right]!=target:
+        return -1
     return right
 result=fun(arr,target)
 print(result)
