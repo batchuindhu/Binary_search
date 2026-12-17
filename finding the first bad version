@@ -1,0 +1,22 @@
+finding the first bad version
+def isbad(mid):
+    arr=[0,0,0,0,0,1,1,1,1,1]
+    if arr[mid]==1:
+        return True
+    else:
+        return False 
+def fun(n):
+    left=0
+    right=n-1
+    while left<=right:
+        mid=(left+right)//2
+        if(isbad(mid)):
+            right=mid-1 
+        else:
+            left=mid+1 
+    return left
+n=10
+result=fun(n)
+print(result)
+    
+    
