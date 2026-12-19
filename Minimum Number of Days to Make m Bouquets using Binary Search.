@@ -1,0 +1,32 @@
+Minimum Number of Days to Make m Bouquets using Binary Search.
+
+def fun(arr,m,k):
+    left=1
+    right=max(arr)
+    bouque=0
+    while left<=right:
+        mid=(left+right)//2
+        count=0
+        bouque=0
+        for i in arr:
+            if i<=mid:
+                bouque+=1 
+            else:
+                count=0
+            if count==k:
+                bouque+=1 
+                count=0
+        if bouque>=m:
+            right=mid-1
+        else:
+            left=mid+1 
+    if left<m:
+        return -1
+    else:
+        return left 
+arr= [1, 10, 3, 10, 2]
+m = 3
+k = 1
+result=fun(arr,m,k)
+print(result)
+
