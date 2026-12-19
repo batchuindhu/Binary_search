@@ -1,0 +1,24 @@
+Koko has some piles of bananas. She has h hours to eat all the bananas.
+Find the minimum eating speed k
+from math import ceil
+arr=[3,6,7,11]
+hours=8
+def fun(arr,hours):
+    left=1
+    right=len(arr)-1
+    ans=0
+    while left<=right:
+        mid=(left+right)//2
+        result=0
+        count=0
+        for i in arr:
+            result+=(ceil(i/mid))    
+        if result>hours:
+            left=mid+1
+        else:
+            right=mid-1 
+    return left 
+temp=fun(arr,hours)
+print(temp)
+    
+    
